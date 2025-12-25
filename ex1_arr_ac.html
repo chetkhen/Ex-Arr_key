@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class=" w-100 vh-100">
+    <div class=" w-50 h-auto mx-auto  bg-info-subtle">
+        <h1 class=" text-center"> Information employee</h1>
+        <div class=" mt-2">
+            <label for="" class=" form-label fs-5 m-2 fw-medium">Id</label>
+            <input type="text" class=" form-control mt-2 py-2 px-2" name="" id="id" placeholder="input id of employee">
+            
+        </div>
+        <div class=" mt-2">
+             <label for="" class=" form-label fs-5 m-2 fw-medium">Name</label>
+            <input type="text" class=" form-control mt-2 py-2 px-2" name="" id="name" placeholder="Input name employee">
+             <label for="" class=" form-label fs-5 m-2 fw-medium">Gender</label>
+        </div>
+        <select name="" id="gender" class=" form-control mt-2 form-select">
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+        </select>
+            <label for="" class=" form-label fs-5 m-2 fw-medium">Address</label>
+              <input type="text" class=" form-control mt-2 py-2 px-2" name="" id="address" placeholder="Input address employee">
+
+             <label for="" class=" form-label fs-5 m-2 fw-medium">Salary</label>
+              <input type="text" class=" form-control mt-2 py-2 px-2" name="" id="salary" placeholder="Input salary employee">
+        <div class=" mt-3 m-2 d-flex gap-3">
+           <button type="button" onclick="Add()" class=" btn btn-primary">Add</button>
+           <button type="button" onclick="View()" class=" btn btn-primary">View</button>
+           <button type="button" onclick="Search()"class=" btn btn-primary">Search</button> 
+           <button type="button" onclick="Delete()" class=" btn btn-danger">Delete</button>
+        </div>
+    </div>
+    <table id="show-information" class=" table w-50 mx-auto mt-2 table-primary">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Address</th>
+            <th>Salary</th>
+        </tr>
+    </table>
+</body>
+</html>
+<script src="./ex1_arr_ac.js"></script>
